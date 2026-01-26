@@ -67,4 +67,24 @@ quiz_questions.append("How many planets is there in our solar system?")
 answer_options.append("A) 9  B) 8  C) 7  D) 6")
 correct_answers.append("B")
 
+# Quiz starts, Questions are displayed with options
+
+for i in range(len(quiz_questions)):
+                                   #I use len here so that it pulls the 10 questions in the container and runs the loop
+    print("\n" + quiz_questions[i])
+    print(answer_options[i])
+
+    player_answer = input("Enter your answer (A/B/C/D): ").upper() # Converts players input to uppercase so it can process valid input
+
+    while player_answer not in ["A","B","C","D"]: # While loop used so that only ABCD can be inputted or else you will be asked to try again
+        print("Please enter a valid option, A/B/C/D")
+        player_answer = input("Enter your answer (A/B/C/D): ").upper() # upper here allows the input to turn to uppercase so its acceptable
+
+    if player_answer == correct_answers[i]:
+        score = score + 1
+
+
+print("\nYour final score is:", score, "Thank you for taking part.")
+# Quiz ends here and is fully functional, everything works.
+
 
